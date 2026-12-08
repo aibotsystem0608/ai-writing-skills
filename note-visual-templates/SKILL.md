@@ -1,6 +1,6 @@
 ---
 name: note-visual-templates
-description: noteの記事（らぼAI実践ノート）のサムネイルと、本文の図・まとめ画像を、決まった見た目で作るためのテンプレート。サムネ、アイキャッチ、見出し画像、図解、チェックリスト、目次を作る・頼む・描くときは、テンプレートという言葉がなくても必ずこのスキルを使う。結論・分かったことの図は note-conclusion-figure、表は note-table-figure、写真とスクショの加工は note-photo-edit を使う。
+description: noteの記事（らぼAI実践ノート）のサムネイルと、本文のチェックリスト・注意・目次などの画像を、決まった見た目で作るためのテンプレート。サムネ、アイキャッチ、見出し画像、チェックリスト、目次を作る・頼む・描くときは、テンプレートという言葉がなくても必ずこのスキルを使う。結論・分かったことの図は note-conclusion-figure、図は note-diagram、表は note-table-figure、写真とスクショの加工は note-photo-edit を使う。
 ---
 
 # らぼAI実践ノートの見た目テンプレート
@@ -8,10 +8,10 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 これは写しです。正本は別の場所にあり、このファイルは正本から自動で作っています。
 
 ## 使い方
-0. このチャットで初めて図・サムネを頼まれたら、作る前に「新しいチャットに下書きだけ渡すと、きれいに作れます」と1回だけ伝える。
-0-2. 結論・分かったことの図は、ここでは作らない。note-conclusion-figure スキルで作る（テンプレートもそちらにある）。表は note-table-figure スキル、写真とスクショの加工は note-photo-edit スキルを使う。
+0. このチャットで初めてサムネを頼まれたら、作る前に「新しいチャットに下書きだけ渡すと、きれいに作れます」と1回だけ伝える。
+0-2. 結論・分かったことの図は、ここでは作らない。note-conclusion-figure スキルで作る（テンプレートもそちらにある）。図は note-diagram スキル、表は note-table-figure スキル、写真とスクショの加工は note-photo-edit スキルを使う。
 0-3. 画像を作るのは全部Muse。ほかのAIは自分で画像を作らず、Museへの頼み文を出す。
-1. 何を作るかを選ぶ：サムネ／図／そのほか。図・そのほかは「図（ジンのテンプレート）」の、その見出しの下だけを見る。
+1. 何を作るかを選ぶ：サムネ／そのほか。そのほかは「ジンのテンプレート」を見る。
 1-2. 絵を入れるときは、どう描くかを「挿絵の描き方」から1つ選ぶ：水彩／絵本ふう／落書き。言われなければ水彩。絵本ふうはノートの紙を使わず、1枚の絵にする。
 2. 選んだテンプレートの画像を見て、色・地・帯・罫線・余白をまねる。中の文字だけを記事に合わせて入れる。
 3. 数字や文字は、記事の本文と1字ずつ合わせる。本文にない数字を足さない。
@@ -33,17 +33,9 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 - 見本：assets/thumbnail/thumbnail-sample.png（この形が基準）
 - ロボットの絵：assets/robot/ （表情12種・驚き顔・紹介ポーズ・切り抜き・アイコン・表情の一覧）。記事に合う表情を1つ選ぶ
 
-## 図（ジンのテンプレート）
+## ジンのテンプレート
 
 共通：クリーム色の紙、左にリングのとじ穴、薄い罫線。手帳のページのような見た目にそろえる。1つの記事の中で、白い背景など別の見た目を混ぜない（絵本ふうの1枚絵と、写真・スクショは別）。
-
-### 図
-- assets/jin/diagram.png：上に画像の枠、下に説明の行。絵や図に説明を添えるときに（写真・スクショには使わない）
-- assets/jin/3step.jpg：3つの箱と矢印。手順や流れを3段で見せるときに
-- assets/jin/2col-compare.png：紺とオレンジの2列。AとBを比べるとき（前と後、できた／できなかった）
-- assets/jin/3col.jpg：紺・緑・オレンジの3列。3つを並べて比べるときに
-- assets/jin/sample-compare-kitchen-27.jpg：見本。たとえを水彩の絵2枚で比べる
-- assets/jin/sample-two-ways-27.png：見本。2つの方法を左右に並べ、片方は本物の画面
 
 ### そのほか
 - assets/jin/body.png：本文。赤の見出し帯＋罫線。節の要点を数行で見せるときに
@@ -123,12 +115,6 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/robot/labo-robot-icon.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/robot/labo-robot-pose-introduce-left.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/robot/labo-robot-pose-introduce.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/2col-compare.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/3step.jpg
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/3col.jpg
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/diagram.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/sample-two-ways-27.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/sample-compare-kitchen-27.jpg
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/checklist.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/review-watercolor.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/body.png
