@@ -1,6 +1,6 @@
 ---
 name: note-visual-templates
-description: noteの記事（らぼAI実践ノート）のサムネイルと、本文の図・表・まとめ画像を、決まった見た目で作るためのテンプレート。サムネ、アイキャッチ、見出し画像、図解、比較表、チェックリスト、目次を作る・頼む・描くときは、テンプレートという言葉がなくても必ずこのスキルを使う。記事の冒頭の「先に結論」の図は、note-conclusion-figure を使う。
+description: noteの記事（らぼAI実践ノート）のサムネイルと、本文の図・表・まとめ画像を、決まった見た目で作るためのテンプレート。サムネ、アイキャッチ、見出し画像、図解、比較表、チェックリスト、目次を作る・頼む・描くときは、テンプレートという言葉がなくても必ずこのスキルを使う。結論・分かったことの図は、note-conclusion-figure を使う。
 ---
 
 # らぼAI実践ノートの見た目テンプレート
@@ -9,8 +9,8 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 
 ## 使い方
 0. このチャットで初めて図・表・サムネを頼まれたら、作る前に「新しいチャットに下書きだけ渡すと、きれいに作れます」と1回だけ伝える。
-0-2. 記事の冒頭の「先に結論」の図は、note-conclusion-figure スキルで作る（そのスキルがないときだけ、下の「結論」を見る）。
-1. 何を作るかを選ぶ：サムネ／結論／表／図／そのほか／写真。結論・表・図・そのほかは「図・表（ジンのテンプレート）」の、その見出しの下だけを見る。写真とスクショは「写真の加工」を見る（ノートの紙に載せない）。
+0-2. 結論・分かったことの図は、ここでは作らない。note-conclusion-figure スキルで作る（テンプレートもそちらにある）。
+1. 何を作るかを選ぶ：サムネ／表／図／そのほか／写真。表・図・そのほかは「図・表（ジンのテンプレート）」の、その見出しの下だけを見る。写真とスクショは「写真の加工」を見る（ノートの紙に載せない）。
 1-2. 絵を入れるときは、どう描くかを「挿絵の描き方」から1つ選ぶ：水彩／絵本ふう／落書き。言われなければ水彩。表には絵を入れない。絵本ふうはノートの紙を使わず、1枚の絵にする。
 2. 選んだテンプレートの画像を見て、色・地・帯・罫線・余白をまねる。中の文字だけを記事に合わせて入れる。
 3. 数字や文字は、記事の本文と1字ずつ合わせる。本文にない数字を足さない。
@@ -35,11 +35,6 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 ## 図・表（ジンのテンプレート）
 
 共通：クリーム色の紙、左にリングのとじ穴、薄い罫線。手帳のページのような見た目にそろえる。1つの記事の中で、白い背景など別の見た目を混ぜない（絵本ふうの1枚絵と、写真・スクショは別）。
-
-### 結論
-- assets/jin/lined-note.png：見出しなしの罫線だけ。結論・短い一言・引用に
-- assets/jin/conclusion-handwritten.png：見本。黄色の【先に結論】＋手書き風の文字、赤の強調と下線、青の下線
-- assets/jin/sample-conclusion-27.png：見本。結論を番号で2つ＋お願い1行、右下に内容に合った小さな絵
 
 ### 表
 - assets/jin/table.jpg：赤い見出し＋3列5行の表。項目ごとに並べる表に
@@ -145,9 +140,6 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/robot/labo-robot-icon.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/robot/labo-robot-pose-introduce-left.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/robot/labo-robot-pose-introduce.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/lined-note.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/conclusion-handwritten.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/sample-conclusion-27.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/table.jpg
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/sample-table-gpu-27.jpg
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/jin/sample-table-howmany-27.png
