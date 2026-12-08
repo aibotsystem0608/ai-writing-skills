@@ -1,6 +1,6 @@
 ---
 name: note-visual-templates
-description: noteの記事（らぼAI実践ノート）のサムネイルと、本文の図・表・まとめ画像を、決まった見た目で作るためのテンプレート。サムネ、アイキャッチ、見出し画像、図解、比較表、チェックリスト、目次を作る・頼む・描くときは、テンプレートという言葉がなくても必ずこのスキルを使う。結論・分かったことの図は、note-conclusion-figure を使う。
+description: noteの記事（らぼAI実践ノート）のサムネイルと、本文の図・表・まとめ画像を、決まった見た目で作るためのテンプレート。サムネ、アイキャッチ、見出し画像、図解、比較表、チェックリスト、目次を作る・頼む・描くときは、テンプレートという言葉がなくても必ずこのスキルを使う。結論・分かったことの図は note-conclusion-figure、写真とスクショの加工は note-photo-edit を使う。
 ---
 
 # らぼAI実践ノートの見た目テンプレート
@@ -9,8 +9,8 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 
 ## 使い方
 0. このチャットで初めて図・表・サムネを頼まれたら、作る前に「新しいチャットに下書きだけ渡すと、きれいに作れます」と1回だけ伝える。
-0-2. 結論・分かったことの図は、ここでは作らない。note-conclusion-figure スキルで作る（テンプレートもそちらにある）。
-1. 何を作るかを選ぶ：サムネ／表／図／そのほか／写真。表・図・そのほかは「図・表（ジンのテンプレート）」の、その見出しの下だけを見る。写真とスクショは「写真の加工」を見る（ノートの紙に載せない）。
+0-2. 結論・分かったことの図は、ここでは作らない。note-conclusion-figure スキルで作る（テンプレートもそちらにある）。写真とスクショの加工は note-photo-edit スキルを使う。
+1. 何を作るかを選ぶ：サムネ／表／図／そのほか。表・図・そのほかは「図・表（ジンのテンプレート）」の、その見出しの下だけを見る。
 1-2. 絵を入れるときは、どう描くかを「挿絵の描き方」から1つ選ぶ：水彩／絵本ふう／落書き。言われなければ水彩。表には絵を入れない。絵本ふうはノートの紙を使わず、1枚の絵にする。
 2. 選んだテンプレートの画像を見て、色・地・帯・罫線・余白をまねる。中の文字だけを記事に合わせて入れる。
 3. 数字や文字は、記事の本文と1字ずつ合わせる。本文にない数字を足さない。
@@ -105,18 +105,6 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 - 見本：assets/illustration/doodle-sample-conclusion.png、doodle-sample-two-images.png
 - 画像生成の指定（英語）：simple hand-drawn doodle icon, thin navy pen line, slightly wobbly, minimal or no fill, zine notebook style, isolated on flat warm cream paper background #FAF6E8, no text, no letters
 
-## 写真の加工
-
-写真とスクショは、ジンのテンプレート（ノートの紙）に載せない。元の写真がそのまま見えるように加工する。
-- 渡された写真を、1枚ずつそのまま出さない。先に全部を見て、並べると分かるもの（前と後、手順の続き、比べる物）は、2〜3枚を1枚に組み合わせる
-- 組み合わせるときは、高さか幅をそろえ、順番があるものは①②③か矢印を付ける。スマホで文字が読めなくなるなら、縦に並べるか、組み合わせない
-- 見せたい所だけに切り抜き、小さい文字は大きくする
-- 見てほしい所に赤い枠を付ける
-- ひとことは、赤い枠の吹き出しか、上の小さな札で入れる（1枚に2〜3個まで）
-- 写真そのものは描き変えない。色や形も変えない
-- 名前・メールアドレス・宛先・コードは、ぼかさず塗りつぶす
-- 見本：assets/photo/photo-sample-screen-27.jpg（スクショに赤枠と吹き出し）、photo-sample-label-27.jpg（写真に札と吹き出し）
-
 ## 画像の場所（URL）
 
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/thumbnail/thumbnail-sample.png
@@ -163,5 +151,3 @@ description: noteの記事（らぼAI実践ノート）のサムネイルと、�
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/illustration/picturebook-sample-too-much.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/illustration/doodle-sample-conclusion.png
 - https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/illustration/doodle-sample-two-images.png
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/photo/photo-sample-label-27.jpg
-- https://raw.githubusercontent.com/aibotsystem0608/ai-writing-skills/main/note-visual-templates/assets/photo/photo-sample-screen-27.jpg
